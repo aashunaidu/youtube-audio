@@ -65,8 +65,8 @@ set PATH=%PATH%;C:\ffmpeg-8.0-full_build\bin
 
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com/yourusername/youtube-audio-converter.git
-   cd youtube-audio-converter
+   git clone https://github.com/aashunaidu/youtube-audio.git
+   cd youtube-audio
    ```
 
 2. Install dependencies:
