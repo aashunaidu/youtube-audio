@@ -17,7 +17,7 @@ except ImportError:
 # ------------ CONFIG ------------
 OUTPUT_DIR = Path.cwd() / "Audio"
 AUDIO_FORMAT = "mp3"
-MP3_KBPS = 192
+MP3_KBPS = 320
 MAX_THREADS = 4  # how many downloads in parallel
 
 # ------------ HELPERS ------------
